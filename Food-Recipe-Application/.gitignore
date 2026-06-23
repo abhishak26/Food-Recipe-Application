@@ -1,0 +1,5 @@
+backend/node_modules/
+frontend/food-blog-app/node_modules/
+backend/.env
+package-lock.json
+.DS_Store
